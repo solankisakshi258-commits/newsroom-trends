@@ -1,42 +1,4 @@
 {
-  "4badf2b01c81dfa0": {
-    "label": "timothee chalamet",
-    "points": [
-      {
-        "ts": "2026-12-20T19:58:42.037620+00:00",
-        "opportunity": 0.6084,
-        "engagement": 0.5355,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6268,
-        "engagement": 0.668,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "ec8768cbae0f3cf3": {
-    "label": "Tom Holland",
-    "points": [
-      {
-        "ts": "2026-12-21T19:46:17.736226+00:00",
-        "opportunity": 0.6157,
-        "engagement": 0.5418,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "46e505c983433b7c": {
     "label": "Christmas",
     "points": [
@@ -84,6 +46,13 @@
       },
       {
         "ts": "2026-12-26T01:42:26.064396+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -431,32 +400,6 @@
       }
     ]
   },
-  "7891699b7229964a": {
-    "label": "दुनिया के सबसे लंबे रेल ब्रिज पर दौड़ती है वंदे भारत ट्रेन, पांच कुतुब मीनार के बराबर ऊंचाई, 5 घंटे में जम्मू से श्रीनगर का सफर",
-    "points": [
-      {
-        "ts": "2026-12-23T09:01:20.545120+00:00",
-        "opportunity": 0.4236,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4209,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3842,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "9bf62b4141b486b1": {
     "label": "werwulf",
     "points": [
@@ -495,25 +438,6 @@
       }
     ]
   },
-  "f700fea2ad4eba84": {
-    "label": "Farah Khan",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "af4b7465c1ccc5a3": {
     "label": "à¤®à¤¹à¤¿à¤²à¤¾ à¤®à¥à¤°à¥à¤à¤¾",
     "points": [
@@ -533,25 +457,6 @@
       },
       {
         "ts": "2026-12-24T01:48:54.973289+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "db540570064f8366": {
-    "label": "CRY LOUDER YUNG WON",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -608,63 +513,6 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
-      }
-    ]
-  },
-  "4448f8ba51493844": {
-    "label": "मुजफ्फरनगर के संधावली कांड में 21 दोषी, 22 साल पुराने डबल मर्डर केस में फैसला; जानें पूरी कहानी",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4748,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4144,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "9a7eaaad2ea93607": {
-    "label": "लंगर के नाम पर 15 मिनट तक दुकान में रुका शख्स, फिर पायजामे में छिपाकर ले गया देसी घी",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4738,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4138,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "414f5dfb3da6d8b8": {
-    "label": "हल्के बुखार ने जेब को दिया तगड़ा झटका…महिला के बिल ने खोल दी प्राइवेट अस्पतालों की पोल?",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4705,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.412,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
       }
     ]
   },
@@ -1240,25 +1088,6 @@
       }
     ]
   },
-  "d03491207335ea15": {
-    "label": "पंजाब में 117 सीटों पर AAP का चुनावी शंखनाद, 37 विधायकों का टिकट कटा, लिस्ट में एक MLA को मिला दोबारा मौका",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4346,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3919,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "259b5c9349b8362c": {
     "label": "दिल्ली की अवैध कॉलोनियों और झुग्गीवासियों को बड़ी राहत, 2030 तक नहीं चलेगा बुलडोजर! संसद से बिल पास",
     "points": [
@@ -1415,101 +1244,6 @@
       }
     ]
   },
-  "ea2585d62f75a52b": {
-    "label": "दुनिया का सबसे बड़ा Ice Snow पार्क, पटना के गांधी मैदान से करीब 5 गुना बड़ा, बर्फ का स्लाइड देखकर यकीन नहीं होगा",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4268,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3875,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "d38a52c86df82aed": {
-    "label": "'आपका काम सेवा करना, ऊंचे महलों में बैठकर आराम करना नहीं', HC की BMC को फटकार; फिश मार्केट भी शिफ्ट नहीं होगा",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4248,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3864,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "9c8375ca013cadf9": {
-    "label": "भोपाल में लड़कियों ने मनचलों को सिखाया सबक, बीच सड़क पर चप्पलों से की पिटाई, राहगीरों ने भी जमकर की धुनाई",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4239,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3859,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "4b57c9a77df610e3": {
-    "label": "बिहटा में हल्‍दीराम, बक्‍सर में कोल्‍ड ड्रिंक, खगड़िया में फूड पार्क, बिहार में 8500 करोड़ से लगेंगे उद्योग, हजारों को रोजगार",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4224,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.385,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "06972f6d5e6d5108": {
-    "label": "ब्रिटिश यूट्यूबर ने पाकिस्तान की खतरनाक ट्रेन के स्लीपर कोच में किया सफर, बोला- नॉर्थ कोरिया से भी बुरा हाल था",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4214,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3845,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "691577522cc646a1": {
     "label": "Moto G77 vs Samsung Galaxy A17 5G: कौन सा फोन लें? क्या रहेगा बजट फ्रेंडली, किसमें मिलेंगे ज्यादा फीचर्स",
     "points": [
@@ -1532,44 +1266,6 @@
         "opportunity": 0.1156,
         "engagement": 0.0,
         "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "2e62c9251e128382": {
-    "label": "Captain Smit Machchhar",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4189,
-        "engagement": 0.0,
-        "velocity": 0.7264,
-        "signals": 4
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3946,
-        "engagement": 0.0,
-        "velocity": 0.7842,
-        "signals": 5
-      }
-    ]
-  },
-  "516bf66193f87dd9": {
-    "label": "Call Me Bae Season 2: 'हीरामंडी' के बाद कल्पना गंधर्व का नया धमाका, 'लाड़ी' गाने से बटोर रहीं सुर्खियां",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4188,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.383,
-        "engagement": 0.0,
-        "velocity": 0.7867,
         "signals": 1
       }
     ]
@@ -1597,25 +1293,6 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
-      }
-    ]
-  },
-  "baf22695cbb388aa": {
-    "label": "29 साल पुराना गाना, देसी रंग में रंग कर जमकर नाची थीं 23 साल की ऐश्वर्या राय, आशा भोसले की आवाज, 90s में हुआ था सुपरहिट",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.4052,
-        "engagement": 0.0,
-        "velocity": 0.8734,
-        "signals": 3
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3632,
-        "engagement": 0.0,
-        "velocity": 0.8734,
-        "signals": 3
       }
     ]
   },
@@ -1694,25 +1371,6 @@
         "engagement": 0.0,
         "velocity": 0.4874,
         "signals": 2
-      }
-    ]
-  },
-  "3eee91dbcbbb7751": {
-    "label": "आसनसोल खदान हादसा:  DNA टेस्ट से पहचान, अंतिम संस्कार हुआ... फिर भी शिवानी को है पति अमित के लौटने का इंतजार",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.2327,
-        "engagement": 0.0,
-        "velocity": 0.4068,
-        "signals": 3
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3827,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
       }
     ]
   },
@@ -1898,25 +1556,6 @@
       }
     ]
   },
-  "518a193cb4422ad4": {
-    "label": "कौन है शम्सुल खान?: जिसने 13 साल पहले ली ब्रिटिश नागरिकता, फिर भी सरकार से लेता रहा वेतन व सेवानिवृत्ति के लाभ",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.1044,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.093,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
   "b101c375b48af930": {
     "label": "इकरा हसन का भाजपा सांसदों को दो टूक जवाब: बोलीं- मुझे न सिखाएं क्या करना है; निशिकांत दुबे को किस बात पर घेरा?",
     "points": [
@@ -1969,228 +1608,6 @@
       }
     ]
   },
-  "1911a70ddf2ff65b": {
-    "label": "भारत-अमेरिका के बीच सैन्य सहयोग की नई मिसाल: युद्ध अभ्यास 2026 में उतरे 1200 सैनिक, सर्जियो गोर ने क्या कहा?",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.1001,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0905,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "6e0d8d9c19219cfc": {
-    "label": "बॉम्बे हाईकोर्ट सख्त: कचरे और खुले नालों पर बीएमसी को चेतावनी- सुधार करें, वरना तुकाराम मुंढे को बुलाना पड़ेगा",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.099,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0899,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "38d0b045d99306ee": {
-    "label": "शरद पवार-स्टालिन और मायावती पर क्यों भड़के राहुल गांधी? विपक्ष में बढ़ी तकरार!",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.0986,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0897,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "904f81d29251712c": {
-    "label": "सुप्रीम कोर्ट: मुखबिर हत्याकांड के आरोपी ग्राम प्रधान को राहत, पत्नी की मौत के बाद 7 जनवरी तक सरेंडर की मोहलत",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.0981,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0894,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "f18fbb52ce12ba48": {
-    "label": "एनआईए: कच्चा बम बनाने का केस, जिसमें मारे गए थे तीन लोग, राष्ट्रीय जांच एजेंसी की चार्जशीट में हुआ ये खुलासा",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.0977,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0892,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "649d34bd1beea2e7": {
-    "label": "विशेष साक्षात्कार: अपनी ही सरकार के खिलाफ क्यों सड़क पर उतरे संजय निषाद? पांच साल क्या कर रहे थे ये भी बताया",
-    "points": [
-      {
-        "ts": "2026-12-23T16:29:45.107426+00:00",
-        "opportunity": 0.097,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      },
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0888,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "8f2a8c3ca3c787a6": {
-    "label": "dada movie review",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.675,
-        "engagement": 0.4499,
-        "velocity": 0.8374,
-        "signals": 2
-      }
-    ]
-  },
-  "d93c9f47e648391c": {
-    "label": "athimanoharam",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6748,
-        "engagement": 1.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "d62ed1be4d27d48d": {
-    "label": "emily in paris season 6",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6727,
-        "engagement": 1.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "9bb5d24a95657029": {
-    "label": "मार्को जानसेन",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6442,
-        "engagement": 0.7676,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "ee2b6b2514a5f86b": {
-    "label": "harry potter tv series",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6284,
-        "engagement": 0.7676,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "204e3bef61f4f38b": {
-    "label": "avengers doomsday india box office",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6284,
-        "engagement": 0.7676,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "4020e612fbc2f7c6": {
-    "label": "turkish cup",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.615,
-        "engagement": 0.668,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "0701a82dfeef8a93": {
-    "label": "steve smith cricket",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.6128,
-        "engagement": 0.668,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "2a395c9040e03e84": {
-    "label": "Christmas Eve",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.535,
-        "engagement": 0.0,
-        "velocity": 0.8374,
-        "signals": 2
-      }
-    ]
-  },
   "e3ad162692ed01c0": {
     "label": "Instagram Live",
     "points": [
@@ -2217,210 +1634,6 @@
       },
       {
         "ts": "2026-12-25T01:43:14.106532+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "8dcb73d3151da6cb": {
-    "label": "Naseer",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "6a94ea863fe76f71": {
-    "label": "FDFS",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "ca78e8d51d058cb4": {
-    "label": "Afghanistan",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "8d7eb2ebac9d8777": {
-    "label": "Jai Balayya",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "6f6e68d1df92f30c": {
-    "label": "Shane",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "482e68dbeed71dc7": {
-    "label": "Ilya",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "a9044caa55c68e04": {
-    "label": "à¤à¥à¤ªà¥à¤à¤¨ à¤¸à¥à¤®à¤¿à¤¤",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "23617d9a439f1636": {
-    "label": "NO NAZAR GULLIKA",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "f86dc09a34d70756": {
-    "label": "SCOUT YAR 12 LAKH PAR",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "29cc2ab14406fdb6": {
-    "label": "Joe Russo",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "5421c88528103032": {
-    "label": "Saudi Super Cup",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "7221fb52cc76d088": {
-    "label": "KING DEHSHAT IN CINEMAS",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "563c529bf475fb37": {
-    "label": "#AlNassr",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "0fdbc2df2fd1b7ff": {
-    "label": "#ScoutTop1InAsiaOnIGLive",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "b73fc01df9c086e8": {
-    "label": "#SamayRaina",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "e3d73e2ec8e5160c": {
-    "label": "#à¤à¤¿à¤¸à¤¾à¤¨_à¤¸à¤®à¥à¤ªà¤¨à¥à¤¨_à¤ªà¥à¤°à¤¦à¥à¤¶_à¤¸à¤®à¥à¤ªà¤¨à¥à¤¨",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.5147,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "45c621590b839676": {
-    "label": "Cristiano Ronaldo",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -2635,18 +1848,6 @@
       {
         "ts": "2026-12-24T01:48:54.973289+00:00",
         "opportunity": 0.4094,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "026c14194ad6f56a": {
-    "label": "Aaj Ki Taaja Khabar Live Updates: WB: खदान हादसे में कंपनी के GM भी अरेस्ट; CM ने पुलिस को दिया धन्यवाद",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4355,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -3047,54 +2248,6 @@
       }
     ]
   },
-  "b90aadfa5e6b0dda": {
-    "label": "IND vs SL: टीम इंडिया की बहुत बड़ी कमजोरी है ये 42 गेंदें, कटक में कहीं पटक ना दे श्रीलंका",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4181,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "432758ed1e2d9dd0": {
-    "label": "15000 में खरीदा था बैल, 15.51 लाख में बिका ‘डुग्गू डॉन’, रफ्तार ऐसी कि हर कोई हुआ दीवाना!",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.418,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "1dea3b19d3cc5427": {
-    "label": "डोपिंग पर अब होगी जेल… राज्यसभा से राष्ट्रीय डोपिंग-रोधी (संशोधन) बिल 2026 पास",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.418,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "5e671da0a215b251": {
-    "label": "Meta Muse AI: WhatsApp पर नया AI एजेंट, आपकी प्राइवेसी पर कितना खतरा?",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4169,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "3c5a89c946ac03cf": {
     "label": "गर्लफ्रेंड को चाहिए थे पैसे... दिवाली पर खरीदी खिलौना पिस्तौल से आशिक ने कर डाली लूट, दो युवक गिरफ्तार",
     "points": [
@@ -3108,30 +2261,6 @@
       {
         "ts": "2026-12-24T01:48:54.973289+00:00",
         "opportunity": 0.396,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "4e24794ab28ad1cf": {
-    "label": "पसंदीदा जैकेट पहनकर ऑफिस पहुंची महिला, अंदर जाने से पहले उतारी, फिर बॉस ने नाराजगी जताकर कही ये बात",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.416,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "3c49c3e1386f91d3": {
-    "label": "Bigg Boss 20 की सक्सेस पार्टी में बिन बुलाए पहुंचे एजाज खान? सिक्योरिटी गार्ड से हुई तीखी बहस, जानें क्या है पूरा मामला",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4159,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -3183,18 +2312,6 @@
       }
     ]
   },
-  "cc817af7e9cb88ec": {
-    "label": "भारत में ही हैं शेख हसीना, दिल्ली से पेट्रापोल रवाना होने की खबर गलत",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4152,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
   "95f9d14d2ed01823": {
     "label": "NDTV Exclusive: 'देश में भी राजकुमार, प्रदेशों में भी...', बृजभूषण शरण सिंह का राहुल गांधी पर तंज",
     "points": [
@@ -3227,18 +2344,6 @@
       {
         "ts": "2026-12-24T01:48:54.973289+00:00",
         "opportunity": 0.3943,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
-      }
-    ]
-  },
-  "c9bff9bb953b016b": {
-    "label": "वांगा, राकेश बेदी, रजा मुराद, नसीरुद्दीन शाह के खिलाफ, इम्तियाज अली सपोर्ट में, कहा- वो बिना लाग-लपेट के बात करते हैं",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4136,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -3299,30 +2404,6 @@
         "engagement": 0.0,
         "velocity": 0.4874,
         "signals": 2
-      }
-    ]
-  },
-  "0e12b7285f97752d": {
-    "label": "दिल्ली में घने कोहरे ने बिगाड़ा शेड्यूल! IGI एयरपोर्ट पर कई उड़ानें रद्द, एयरलाइंस ने जारी की एडवाइजरी",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4093,
-        "engagement": 0.0,
-        "velocity": 0.8374,
-        "signals": 2
-      }
-    ]
-  },
-  "87c9f53222f3e678": {
-    "label": "King Box Office Prediction: पहले वीकेंड ‘किंग’ करेगी 350 करोड़ की कमाई, ट्रेड एक्सपर्ट ने कर डाली भविष्यवाणी",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4089,
-        "engagement": 0.0,
-        "velocity": 0.7867,
-        "signals": 1
       }
     ]
   },
@@ -3413,18 +2494,6 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
-      }
-    ]
-  },
-  "22e226bed1fc8414": {
-    "label": "अफगानिस्तान में पाक की एयरस्ट्राइक, जारी किया तबाही का वीडियो; रिहायशी इलाकों पर हमले पर भारत ने लताड़ा",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.4051,
-        "engagement": 0.0,
-        "velocity": 0.8374,
-        "signals": 2
       }
     ]
   },
@@ -3635,54 +2704,6 @@
         "opportunity": 0.094,
         "engagement": 0.0,
         "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "c91ea31a592511b3": {
-    "label": "Srishti Bharti Bhojpuri Song: सृष्टि भारती का भोजपुरी सॉन्ग 'बलम गइले बहरे' यूट्यूब पर रिलीज, बेबी काजल के डांस ने मचाई धूम",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3927,
-        "engagement": 0.0,
-        "velocity": 0.8374,
-        "signals": 2
-      }
-    ]
-  },
-  "2c345a4f015283c5": {
-    "label": "King Advance Booking: रिलीज से पहले ‘किंग’ ने मचा दिया गदर, एडवांस बुकिंग में कमाएं इतने करोड़",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3926,
-        "engagement": 0.0,
-        "velocity": 0.8734,
-        "signals": 3
-      }
-    ]
-  },
-  "2c893850dabe7bfb": {
-    "label": "Arvind Akela Kallu Shilpi Raj Bhojpuri song: शिल्पी राज-अरविंद अकेला कल्लू की जोड़ी का धमाल, भोजपुरी सॉन्ग 'गजब लागेलु' की यूट्यूब पर धूम",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.392,
-        "engagement": 0.0,
-        "velocity": 0.8374,
-        "signals": 2
-      }
-    ]
-  },
-  "1e029856707aac7d": {
-    "label": "कल का मौसम: दिल्ली-यूपी में ठंड और कोहरे का अलर्ट, राजस्थान-हरियाणा में बारिश-ओलावृष्टि, पहाड़ों पर बर्फबारी",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.3897,
-        "engagement": 0.0,
-        "velocity": 0.7867,
         "signals": 1
       }
     ]
@@ -4162,18 +3183,6 @@
       {
         "ts": "2026-12-24T01:48:54.973289+00:00",
         "opportunity": 0.0905,
-        "engagement": 0.0,
-        "velocity": 0.0867,
-        "signals": 1
-      }
-    ]
-  },
-  "4b39af3def2f83c9": {
-    "label": "बंगाल में सियासी विवाद: राहुल गांधी के दौरे के बाद सड़क पर छिड़का गंगाजल, भाजपा कार्यकर्ताओं ने किया शुद्धिकरण",
-    "points": [
-      {
-        "ts": "2026-12-23T21:30:24.238058+00:00",
-        "opportunity": 0.0888,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -7280,6 +6289,13 @@
       },
       {
         "ts": "2026-12-26T01:42:26.064396+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -12698,6 +11714,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -12885,6 +11908,13 @@
       },
       {
         "ts": "2026-12-26T01:42:26.064396+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -15289,6 +14319,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -15385,6 +14422,13 @@
       },
       {
         "ts": "2026-12-26T01:42:26.064396+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -18058,6 +17102,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -19710,6 +18761,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -19742,6 +18800,13 @@
     "points": [
       {
         "ts": "2026-12-26T01:42:26.064396+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -20511,6 +19576,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20554,6 +19626,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20590,6 +19669,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20616,6 +19702,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20624,6 +19717,13 @@
     "points": [
       {
         "ts": "2026-12-26T08:31:08.439165+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -20676,6 +19776,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20688,6 +19795,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -20696,6 +19810,13 @@
     "points": [
       {
         "ts": "2026-12-26T08:31:08.439165+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -20744,6 +19865,13 @@
     "points": [
       {
         "ts": "2026-12-26T08:31:08.439165+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -20800,6 +19928,13 @@
       {
         "ts": "2026-12-26T15:14:05.116190+00:00",
         "opportunity": 0.4533,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3877,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -21405,6 +20540,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0983,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -21440,6 +20582,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1088,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0981,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -21792,6 +20941,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0962,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -21890,6 +21046,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0955,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -21925,6 +21088,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1044,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0954,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -22208,6 +21378,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0931,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -22255,6 +21432,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1001,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0926,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -22368,6 +21552,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0921,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -22391,6 +21582,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0975,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.091,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -22444,6 +21642,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0891,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -22491,6 +21696,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.101,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0932,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -22563,6 +21775,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0923,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -22589,6 +21808,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0854,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -22612,6 +21838,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0885,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0853,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -22730,6 +21963,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5499,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -22761,6 +22001,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.535,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -22788,6 +22035,13 @@
       },
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -22926,6 +22180,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -22995,6 +22256,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23026,6 +22294,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23053,6 +22328,13 @@
       },
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.5147,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -23097,6 +22379,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4258,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3956,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23191,6 +22480,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3937,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23234,6 +22530,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.392,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23250,6 +22553,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4198,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3917,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23281,6 +22591,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4185,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3909,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23339,6 +22656,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.388,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23355,6 +22679,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4138,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3879,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23413,6 +22744,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3873,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23429,6 +22767,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4255,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3953,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23460,6 +22805,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4123,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.387,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23542,6 +22894,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3868,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23558,6 +22917,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4119,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3867,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23580,6 +22946,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3865,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23596,6 +22969,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4111,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3862,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23618,6 +22998,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3861,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23634,6 +23021,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4109,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3861,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23665,6 +23059,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4103,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3857,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23735,6 +23136,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3848,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23751,6 +23159,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4089,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3848,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23773,6 +23188,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3844,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23789,6 +23211,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4081,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3843,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23823,6 +23252,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3833,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23839,6 +23275,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.406,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.383,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23861,6 +23304,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3904,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23877,6 +23327,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4084,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.383,
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
@@ -23899,6 +23356,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3821,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23915,6 +23379,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4043,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3819,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23937,6 +23408,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3816,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -23953,6 +23431,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4035,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3814,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -23987,6 +23472,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3805,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24003,6 +23495,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4018,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3803,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24025,6 +23524,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3801,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24041,6 +23547,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4014,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.38,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24063,6 +23576,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3798,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24079,6 +23599,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4008,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3797,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24101,6 +23628,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3794,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24120,6 +23654,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3789,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24136,6 +23677,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4114,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3864,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24170,6 +23718,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3782,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -24186,6 +23741,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.3985,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3782,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24208,6 +23770,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1144,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24224,6 +23793,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4007,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3781,
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
@@ -24246,6 +23822,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1138,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24264,6 +23847,13 @@
         "opportunity": 0.395,
         "engagement": 0.0,
         "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1127,
+        "engagement": 0.0,
+        "velocity": 0.0867,
         "signals": 1
       }
     ]
@@ -24454,6 +24044,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1148,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24530,6 +24127,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4333,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4003,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24636,6 +24240,13 @@
         "engagement": 0.0,
         "velocity": 0.9014,
         "signals": 4
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3061,
+        "engagement": 0.0,
+        "velocity": 0.7264,
+        "signals": 4
       }
     ]
   },
@@ -24652,6 +24263,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1107,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0994,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -24693,6 +24311,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0969,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24728,6 +24353,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1121,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1003,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -24774,6 +24406,13 @@
         "engagement": 0.0,
         "velocity": 0.4068,
         "signals": 3
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2101,
+        "engagement": 0.0,
+        "velocity": 0.4068,
+        "signals": 3
       }
     ]
   },
@@ -24790,6 +24429,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4165,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3896,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -24823,6 +24469,13 @@
         "opportunity": 0.2635,
         "engagement": 0.0,
         "velocity": 0.4874,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1228,
+        "engagement": 0.0,
+        "velocity": 0.1374,
         "signals": 2
       }
     ]
@@ -24867,6 +24520,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0918,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24883,6 +24543,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0975,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.091,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -24905,6 +24572,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0873,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24921,6 +24595,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.097,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0907,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -24943,6 +24624,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0902,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24962,6 +24650,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0901,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -24978,6 +24673,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0944,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.089,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -25012,6 +24714,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0887,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -25028,6 +24737,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0935,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0884,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -25062,6 +24778,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0866,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -25078,6 +24801,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0906,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0866,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -25100,6 +24830,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0864,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -25112,6 +24849,13 @@
         "engagement": 1.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.6234,
+        "engagement": 0.733,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -25194,6 +24938,13 @@
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.6176,
         "engagement": 0.5418,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5636,
+        "engagement": 0.5355,
         "velocity": 0.7867,
         "signals": 1
       }
@@ -25424,6 +25175,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25432,6 +25190,13 @@
     "points": [
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
+        "opportunity": 0.4838,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
         "opportunity": 0.4838,
         "engagement": 0.0,
         "velocity": 0.7867,
@@ -25448,6 +25213,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4838,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25460,6 +25232,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4826,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25469,6 +25248,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4694,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4232,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25496,6 +25282,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4211,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25505,6 +25298,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4624,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4188,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25520,6 +25320,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4184,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25529,6 +25336,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4615,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4182,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25544,6 +25358,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4176,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25553,6 +25374,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.46,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4172,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25568,6 +25396,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4165,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25577,6 +25412,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4586,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4163,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25592,6 +25434,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4138,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25601,6 +25450,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4539,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4134,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25616,6 +25472,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4112,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -25625,6 +25488,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4517,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4105,
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
@@ -25640,6 +25510,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4116,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25649,6 +25526,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.451,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4116,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25664,6 +25548,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4114,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25673,6 +25564,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4485,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4099,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25688,6 +25586,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4082,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -25697,6 +25602,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.448,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4096,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25712,6 +25624,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4093,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25721,6 +25640,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.447,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4075,
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
@@ -25736,6 +25662,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4064,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
       }
     ]
   },
@@ -25745,6 +25678,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.445,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4077,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25760,6 +25700,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4064,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25769,6 +25716,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4429,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4064,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25784,6 +25738,13 @@
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2812,
+        "engagement": 0.0,
+        "velocity": 0.4874,
+        "signals": 2
       }
     ]
   },
@@ -25793,6 +25754,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.44,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4045,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25808,6 +25776,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4037,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25817,6 +25792,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4385,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4036,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25832,6 +25814,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4011,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25841,6 +25830,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4344,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.401,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25856,6 +25852,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4009,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25865,6 +25868,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.434,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4007,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25880,6 +25890,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4001,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25889,6 +25906,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.433,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4001,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25904,6 +25928,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25913,6 +25944,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4328,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25928,6 +25966,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3995,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25937,6 +25982,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.432,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3994,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25952,6 +26004,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3993,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25961,6 +26020,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4313,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.399,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -25976,6 +26042,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3989,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -25985,6 +26058,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4302,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3983,
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
@@ -26012,6 +26092,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3972,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -26021,6 +26108,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.4203,
+        "engagement": 0.0,
+        "velocity": 0.8374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3906,
         "engagement": 0.0,
         "velocity": 0.8374,
         "signals": 2
@@ -26036,6 +26130,13 @@
         "engagement": 0.0,
         "velocity": 0.7867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3809,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
       }
     ]
   },
@@ -26045,6 +26146,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.3817,
+        "engagement": 0.0,
+        "velocity": 0.9014,
+        "signals": 4
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3563,
         "engagement": 0.0,
         "velocity": 0.9014,
         "signals": 4
@@ -26060,6 +26168,13 @@
         "engagement": 0.0,
         "velocity": 0.9242,
         "signals": 5
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.3375,
+        "engagement": 0.0,
+        "velocity": 0.9242,
+        "signals": 5
       }
     ]
   },
@@ -26072,6 +26187,13 @@
         "engagement": 0.0,
         "velocity": 0.4874,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2791,
+        "engagement": 0.0,
+        "velocity": 0.4874,
+        "signals": 2
       }
     ]
   },
@@ -26081,6 +26203,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.3071,
+        "engagement": 0.0,
+        "velocity": 0.4874,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2737,
         "engagement": 0.0,
         "velocity": 0.4874,
         "signals": 2
@@ -26108,6 +26237,13 @@
         "engagement": 0.0,
         "velocity": 0.4068,
         "signals": 3
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2081,
+        "engagement": 0.0,
+        "velocity": 0.4068,
+        "signals": 3
       }
     ]
   },
@@ -26117,6 +26253,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1196,
+        "engagement": 0.0,
+        "velocity": 0.1374,
+        "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1097,
         "engagement": 0.0,
         "velocity": 0.1374,
         "signals": 2
@@ -26132,6 +26275,13 @@
         "engagement": 0.0,
         "velocity": 0.1374,
         "signals": 2
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.1077,
+        "engagement": 0.0,
+        "velocity": 0.1374,
+        "signals": 2
       }
     ]
   },
@@ -26141,6 +26291,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1111,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0996,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -26156,6 +26313,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0973,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -26165,6 +26329,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1069,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0969,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -26180,6 +26351,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0952,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -26189,6 +26367,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.1039,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.095,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -26204,6 +26389,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0939,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -26213,6 +26405,13 @@
       {
         "ts": "2026-12-26T19:39:16.377280+00:00",
         "opportunity": 0.0921,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0876,
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
@@ -26228,6 +26427,13 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0858,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
       }
     ]
   },
@@ -26240,6 +26446,217 @@
         "engagement": 0.0,
         "velocity": 0.0867,
         "signals": 1
+      },
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.0858,
+        "engagement": 0.0,
+        "velocity": 0.0867,
+        "signals": 1
+      }
+    ]
+  },
+  "2b4d176710498027": {
+    "label": "aishwarya rai",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.6316,
+        "engagement": 0.233,
+        "velocity": 0.8374,
+        "signals": 2
+      }
+    ]
+  },
+  "8eebcaff6b7f3ed9": {
+    "label": "amitabh bachchan",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.6053,
+        "engagement": 0.6976,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "4bebfa74cca6e1c4": {
+    "label": "covid 19 italy cases",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.581,
+        "engagement": 0.5355,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "41df905bf55d0ef8": {
+    "label": "mammootty",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.571,
+        "engagement": 0.5355,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "53d628fc3957d5f4": {
+    "label": "matias fernandez-pardo",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5691,
+        "engagement": 0.5355,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "5a6bc0a751fa79e8": {
+    "label": "pm kisan yojana",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5691,
+        "engagement": 0.5355,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "ca34f20e37e07385": {
+    "label": "Cherki",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "e0eae2da6c86aa36": {
+    "label": "Donnarumma",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.5147,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "15bb139bb4bf7b37": {
+    "label": "रेलवे कानून सख्त बनाने की तैयारी: पथराव पर 3000, चादर चोरी पर 2000 जुर्माना; कल राज्यसभा में पेश होगा विधेयक",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.478,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "bb48a6c696e14572": {
+    "label": "इजराइल में सरकार विरोधी हिंसक प्रदर्शन, PM आइसेनकोट ने चेतावनी; नेतन्याहू पर साधा निशाना",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4757,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "adcb755d10960361": {
+    "label": "महाराष्ट्र: नंदुरबार हेलीपैड पर भीड़ प्रबंधन में लापरवाही, सीएम नाराज; पुणे के पब के बाहर फायरिंग, युवक घायल",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4668,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "3dafd10d1b7baf01": {
+    "label": "न्यूज अपडेट: द्वीपोत्सव का उद्घाटन करने अंडमान पहुंचे उपराष्ट्रपति; पूर्व पत्नी से शादी करने पर युवक की हत्या",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4652,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "7dfe3000afce946a": {
+    "label": "banks cyber attacks",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4283,
+        "engagement": 0.2677,
+        "velocity": 0.4874,
+        "signals": 2
+      }
+    ]
+  },
+  "844b88b5afa87f2a": {
+    "label": "Aaj Ki Taaja Khabar Live Updates: गाजा में इजराइली गोलीबारी में कम से कम 10 लोगों की मौत",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4212,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "2d85031959f374d6": {
+    "label": "अद‍ित‍ि शर्मा ने UPSC में पाई AIR-6, जश्‍न में डूबा लाखेरी स्टेशन, ढोल-नगाड़ों पर जमकर नाचे लोग",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4197,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "854ff23d609e1620": {
+    "label": "चीन ने 5 सालों में 1200 डिग्रियां खत्म की, समझिए भविष्य के लिए क्या बुन रहा है",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.4193,
+        "engagement": 0.0,
+        "velocity": 0.7867,
+        "signals": 1
+      }
+    ]
+  },
+  "b659f8e9174a91d2": {
+    "label": "बांग्लादेश में जारी बवाल के बीच आज कोलकाता पहुंच रहीं शेख हसीना, सड़क रास्ते से वतन वापसी का प्लान",
+    "points": [
+      {
+        "ts": "2026-12-26T23:34:54.081643+00:00",
+        "opportunity": 0.2394,
+        "engagement": 0.0,
+        "velocity": 0.5042,
+        "signals": 5
       }
     ]
   }
